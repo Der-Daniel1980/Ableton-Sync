@@ -1,0 +1,21 @@
+// tools/cargo-win.sh setzt die Version aus Cargo.toml ein
+1 ICON "ableton-sync.ico"
+1 VERSIONINFO
+FILEVERSION @KOMMA@,0
+PRODUCTVERSION @KOMMA@,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040704B0"
+    BEGIN
+      VALUE "FileDescription", "Ableton Sync"
+      VALUE "ProductName", "Ableton Sync"
+      VALUE "FileVersion", "@VERSION@"
+      VALUE "ProductVersion", "@VERSION@"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0407, 1200
+  END
+END

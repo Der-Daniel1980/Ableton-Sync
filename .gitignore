@@ -1,0 +1,8 @@
+target/
+dist/
+daten/
+AbletonSync-update/
+AbletonSync.exe
+symbol/ableton-sync.rc
+symbol/ableton-sync.res
+__pycache__/
